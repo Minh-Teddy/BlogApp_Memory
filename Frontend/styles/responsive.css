@@ -1,0 +1,15 @@
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+@media (max-width: 768px) {
+    .navbar { padding: 0 16px; }
+    .nav-brand span { display: none; }
+    .btn-create span { display: none; }
+    .btn-create { padding: 9px 12px; }
+    .hero { flex-direction: column; align-items: flex-start; padding: 40px 20px 30px; }
+    .hero-title { font-size: 28px; }
+    .main-content { padding: 24px 16px 48px; }
+    .memory-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .filter-bar { flex-direction: column; align-items: flex-start; }
+}
