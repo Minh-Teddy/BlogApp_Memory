@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="cbe3afe6-bc76-454d-bf3b-e96b7c577468" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Memory.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Backend" beforeDir="false" afterPath="$PROJECT_DIR$/Backend" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/assets/login_bg.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/auth.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/dashboard.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/dashboard.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/dashboard.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Frontend/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/js/auth.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/js/comments.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/js/config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/js/main.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/js/memory.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/js/state.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/js/ui.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/js/utils.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/styles/comments.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/styles/components.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/styles/hero.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/styles/memory-card.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/styles/modal.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/styles/navbar.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/styles/reset.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/styles/responsive.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/styles/variables.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_description_for_figma.md" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3CjpmIWSnKxyAAKlUF0CJx2FOg3" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "Spring Boot.Memory.executor": "Run",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Project Memory/Memory",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="ExtractSuperBase.RECENT_KEYS">
+      <recent name="com.ted.Backend.Services.Impl" />
+      <recent name="com.ted.Backend.Services" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Memory" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <option name="ALTERNATIVE_JRE_PATH" value="$USER_HOME$/.jdks/openjdk-26" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.ted.Backend.BackendApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.32098.37" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="cbe3afe6-bc76-454d-bf3b-e96b7c577468" name="Changes" comment="" />
+      <created>1776908991186</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776908991186</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="dependencySupport" implementationName="java:org.springframework:spring-core" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework.security:spring-security-core" />
+    <option featureType="dependencySupport" implementationName="executable:docker" />
+    <option featureType="dependencySupport" implementationName="java:jakarta.validation:jakarta.validation-api" />
+    <option featureType="dependencySupport" implementationName="java:jakarta.persistence:jakarta.persistence-api" />
+    <option featureType="dependencySupport" implementationName="executable:kubectl" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework.data:spring-data-commons" />
+    <option featureType="dependencySupport" implementationName="java:org.hibernate.validator:hibernate-validator" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework.boot:spring-boot" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework:spring-webmvc" />
+    <option featureType="dependencySupport" implementationName="java:org.projectlombok:lombok" />
+  </component>
+</project>

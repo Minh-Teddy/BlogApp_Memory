@@ -7,10 +7,10 @@ const API_BASE_URL = 'http://localhost:8080/api/auth';
  */
 function toggleAuthMode(event, mode) {
     event.preventDefault();
-    
+
     const loginForm = document.getElementById('login-form');
     const registerForm = document.getElementById('register-form');
-    
+
     if (mode === 'register') {
         loginForm.classList.add('hidden');
         setTimeout(() => {
@@ -29,11 +29,11 @@ function toggleAuthMode(event, mode) {
  */
 async function handleLogin(event) {
     event.preventDefault(); // Prevent form from reloading page
-    
+
     const email = document.getElementById('login-email').value;
     const password = document.getElementById('login-password').value;
     const submitBtn = event.target.querySelector('button');
-    
+
     // UI state: Loading
     const originalText = submitBtn.innerHTML;
     submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Processing...';
@@ -46,8 +46,8 @@ async function handleLogin(event) {
             headers: {
                 'Content-Type': 'application/json'
             },
-            body: JSON.stringify({ email, password })
-            // Không dùng credentials: "include" vì backend dùng JWT stateless, không dùng cookie
+            body: JSON.stringify({ email, password }),
+            credentials: "include"
         });
 
         // Many APIs return a JSON response, even for errors
@@ -60,14 +60,13 @@ async function handleLogin(event) {
 
         if (response.ok) {
             showToast('Login successful!', 'success');
-            
-            // Lưu JWT token vào localStorage để dùng cho các request tiếp theo
-            const token = data.token; // Backend trả về { token: "eyJ..." }
+
+            //TODO: Save the JWT token returned by backend
+            const token = data.token;
             localStorage.setItem('token', token);
-            
-            // Redirect về dashboard sau khi đăng nhập thành công
-            window.location.href = 'dashboard.html';
-        } else {
+
+            //Redirect to home page
+            window.location.href = 'index.html';
             const errorMsg = data?.message || 'Login failed. Please check your credentials.';
             showToast(errorMsg, 'error');
         }
@@ -86,7 +85,7 @@ async function handleLogin(event) {
  */
 async function handleRegister(event) {
     event.preventDefault();
-    
+
     const name = document.getElementById('register-name').value;
     const email = document.getElementById('register-email').value;
     const password = document.getElementById('register-password').value;
@@ -136,7 +135,7 @@ function showToast(message, type = 'success') {
     const toast = document.getElementById('toast');
     toast.textContent = message;
     toast.className = `toast show ${type}`;
-    
+
     // Hide after 3 seconds
     setTimeout(() => {
         toast.classList.remove('show');
