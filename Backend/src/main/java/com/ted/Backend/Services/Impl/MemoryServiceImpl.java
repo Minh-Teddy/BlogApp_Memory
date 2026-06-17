@@ -99,4 +99,10 @@ public class MemoryServiceImpl implements MemoryService {
     }
 
 
+    @Transactional 
+    @Override
+    public void updateMemory(long id){
+        
+    }
+
 }
